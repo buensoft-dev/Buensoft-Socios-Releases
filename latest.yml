@@ -1,8 +1,8 @@
-version: 2.5.10
+version: 2.6.2
 files:
-  - url: Buensoft-Socios-Cloud-Setup-2.5.10.exe
-    sha512: 5GcyJIsrcSuGy8us19VCta/TUNmmUSI8cGCFvVcQudYjJxjNKKtVPjnoQ1ysEEADQBZpQq9aE5S3VK9qb84V6A==
-    size: 152679893
-path: Buensoft-Socios-Cloud-Setup-2.5.10.exe
-sha512: 5GcyJIsrcSuGy8us19VCta/TUNmmUSI8cGCFvVcQudYjJxjNKKtVPjnoQ1ysEEADQBZpQq9aE5S3VK9qb84V6A==
-releaseDate: '2026-08-03T06:22:33.569Z'
+  - url: Buensoft-Socios-Cloud-Setup-2.6.2.exe
+    sha512: nIhHvucgKWMzpjwpwzfTplsx1Uy/Wjn4TkZzfJGjsAx2IY9vqI7/UOwUoqVyQVNVU4NYBpSdfAch+VFOgXamGA==
+    size: 154619470
+path: Buensoft-Socios-Cloud-Setup-2.6.2.exe
+sha512: nIhHvucgKWMzpjwpwzfTplsx1Uy/Wjn4TkZzfJGjsAx2IY9vqI7/UOwUoqVyQVNVU4NYBpSdfAch+VFOgXamGA==
+releaseDate: '2026-08-06T19:12:20.290Z'
